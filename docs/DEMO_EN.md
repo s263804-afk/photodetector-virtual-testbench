@@ -22,5 +22,4 @@ so the firmware's ERR_SESSION response matters more than socket connectivity.
 The report contains the ELF hash, fixture hashes, configuration, session IDs,
 limits and observed results. These results validate the virtual workflow. Real
 ADC/DMA, analog design, physical serial links and instrument calibration remain
-future hardware work. AI helped implement and test the project; my personal
-learning record tracks the parts I can independently explain and modify.
+future hardware work. AI helped implement and test the project.

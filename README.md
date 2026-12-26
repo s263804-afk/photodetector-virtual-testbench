@@ -71,7 +71,7 @@ C# independent comparison and analysis → JSON/CSV/HTML.
 - [Environment](docs/environment.md): versions, official sources and setup issues.
 - [Test plan](docs/test-plan.md), [actual bug report](docs/bug-report.md).
 - [English demo](docs/DEMO_EN.md), [CV entry](docs/CV_ENTRY_EN.md).
-- [AI contribution](docs/AI_ASSISTANCE.md) and [personal learning](docs/LEARNING_PROGRESS.md).
+- [Project contributions and AI assistance](docs/AI_ASSISTANCE.md).
 
 Renode1.17.0's portable bundle includes an oldNET8.0.10 runtime. Our C# host uses
 NET10.0.15; the simulator vendor runtime is a separate documented dependency gap.

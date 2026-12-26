@@ -11,7 +11,7 @@ firmware advertises exact expected fields; compatibility with other firmware is 
 The reviewer independently reran all555 C assertions and recomputed the noise reference.
 
 Evidence boundaries acknowledged: no physical ADC/analog/timing validation, no clean-OS
-installation, remote CI not yet observed, personal mastery not certified by code review.
+installation, remote CI not yet observed at the time of review.
 Additional actual incident during verification: Renode's shared global history file
 contended between processes. A per-launch config/history fixed this; failure evidence
 is saved in review-history-race-red.log and review-history-race-renode.log.

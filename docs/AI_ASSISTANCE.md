@@ -9,7 +9,5 @@ C# host code, tests, build scripts and documentation, ran automated checks, and
 used a separate AI review for release review. AI-assisted implementation is not
 represented as unaided personal authorship of every line.
 
-Technical evidence records executed builds/tests and observed outputs. Personal
-mastery has its own record: E1–E8 explanations, modification exercises and English
-retelling are still pending learner demonstration. No physical hardware or
-measured detector experience is claimed. Publication does not change that record.
+The verification covers firmware running in Renode with synthetic inputs.
+[Hardware validation](hardware-gap.md) remains outside the scope of these tests.

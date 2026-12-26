@@ -1,6 +1,6 @@
 # Photodetector Monitoring & Automated Test Bench — Design
 
-Prepared 12 November 2026. Concrete scenario selected by the learner: photodetector monitoring and automated testing, using computer simulation only.
+Prepared 12 November 2026. Concrete scenario selected by the project owner: photodetector monitoring and automated testing, using computer simulation only.
 
 ## Workplace purpose
 

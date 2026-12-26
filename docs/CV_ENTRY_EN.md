@@ -9,6 +9,3 @@ Independent personal portfolio project; developed with AI assistance.
   checked3968 returned sample tuples, and exported traceable JSON/CSV/HTML reports.
 - Verified noise statistics against an independent saved reference and tested
   lost replies, cancellation, disconnect and firmware reset without assuming TCP closes.
-
-Use project ownership and verified deliverables accurately. Interview readiness
-must be demonstrated separately through the exercises in docs/lessons.

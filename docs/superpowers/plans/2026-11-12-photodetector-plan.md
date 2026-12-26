@@ -2,7 +2,7 @@
 
 > **For agentic workers:** Use `superpowers:executing-plans` to implement this plan task by task. Where unavailable, apply the same sequential build/test/evidence workflow. No subagent implementation is selected by this work order.
 
-**Goal:** Execute STM32-target firmware in Renode and verify a concrete photodetector-monitoring workflow using C#, while teaching each engineering step English-languagely.
+**Goal:** Execute STM32-target firmware in Renode and verify a concrete photodetector-monitoring workflow using C#.
 
 **Architecture:** A C# tool sends protocol commands and explicitly virtual sample data to ARM C firmware through an emulated UART. The firmware processes samples; independent C# references check results and produce traceable reports.
 
@@ -40,7 +40,6 @@
 - [ ] Build a minimal project-owned firmware smoke program with UART startup output, load the ARM ELF in Renode and capture its output.
 - [ ] Configure the UART network terminal without negotiation bytes, verify local connectivity and record any clock/peripheral limitations.
 - [ ] If blocked, investigate and record the exact unsupported register/model behaviour; preserve independent tasks but do not report ARM success.
-- [ ] Teach compile, link, load, emulate, boot and inspect. Save lesson, evidence and a local commit.
 
 ## E2 — Portable processing core
 
@@ -53,7 +52,6 @@
 - [ ] Add the optical step vector: 64 values 124 followed by 64 values 869; first step output 170, 16th changed output 869.
 - [ ] Implement the bounded ring buffer and `uint32_t` sum; no dynamic allocation.
 - [ ] Run host-C tests, including available compiler warnings/sanitizers. Record compiler support; do not claim unavailable checks.
-- [ ] Teach buffer, accumulate, overflow, smooth out and settle. Learner changes a vector and computes its expected first outputs. Commit.
 
 ## E3 — Protocol and streaming parser
 
@@ -67,7 +65,6 @@
 - [ ] Test signed input, non-integer, code 4096, empty FEED and 17-sample FEED; reject before a batch can mutate state.
 - [ ] Implement bounded streaming parsers and codecs; create at least three cross-language golden frames with independently checked expected bytes.
 - [ ] Run host C/.NET tests, inspect emitted bytes and save evidence.
-- [ ] Teach frame, checksum, fragment, parse, discard and resynchronise. Learner corrupts a fixture and predicts the observed failure. Commit.
 
 ## E4 — State, sequence and actual firmware integration
 
@@ -82,7 +79,6 @@
 - [ ] Implement the device state machine, bounded response generation and UART integration.
 - [ ] Cross-compile the actual project, load it in Renode and execute HELLO→START→FEED→STATUS→STOP; verify numerical output against E2 vectors.
 - [ ] Capture ELF hash, compiler flags, platform version and UART log.
-- [ ] Teach transition, initialise, reject, acknowledge and replay. Learner traces one command from bytes to response. Commit.
 
 ## E5 — Optical model and independent reference
 
@@ -95,7 +91,7 @@
 - [ ] Test settled step results, rail flags and excluded clipped points; linear fit requires at least three valid distinct power levels.
 - [ ] Implement the model, independent moving-average reference, voltage conversion and measurement summaries.
 - [ ] Save exact deterministic/noisy vectors, metadata and hashes. Use reference fixture results checked separately from production analysis code.
-- [ ] Run .NET tests and teach responsivity, gain, offset, clip, subtract and fit. Learner converts one microwatt input to voltage and code. Commit.
+- [ ] Run .NET tests for responsivity, gain, offset, clipping and fitting.
 
 ## E6 — C# transport and fault recovery
 
@@ -111,7 +107,6 @@
 - [ ] Run real Renode integration: lost FEED response then retry must return cached data and increase processed count only once.
 - [ ] Reset firmware during a test while retaining the UART TCP connection: next valid non-HELLO receives ERR_SESSION; host marks interruption, closes/invalidates the session, reconnects with HELLO and confirms STOPPED/expected sequence. Also verify the disconnect path.
 - [ ] Send overflow garbage followed by valid PING and prove recovery.
-- [ ] Teach time out, retry, reconnect, recover from and rule out. Learner explains transport success versus application success. Commit.
 
 ## E7 — Automated characterisation and report
 
@@ -125,11 +120,10 @@
 - [ ] Run all optical scenarios against the ARM firmware in Renode, not just the C# reference.
 - [ ] Compare actual versus expected results using the design's exact limits; save raw records and reports.
 - [ ] Record an English bug report about one actual failure; if a teaching fault is injected, label it deliberate.
-- [ ] Teach characterise, calibrate against, compare with, flag and trace back. Learner gives a two-minute explanation of one report and its limitations. Commit.
 
-## E8 — Reproducibility, portfolio and learning gate
+## E8 — Reproducibility and release documentation
 
-**Files:** Create README, architecture/hardware-gap/AI-assistance/progress/learning/resume documents, CI workflow, `reports/verification.md`, demo script and conditional CV bullets.
+**Files:** Create README, architecture/hardware-gap/AI-assistance/progress/resume documents, CI workflow, `reports/verification.md`, demo script and conditional CV bullets.
 
 **Interfaces:** Produces an independent reproducible virtual test bench and a truthful portfolio handoff.
 
@@ -138,9 +132,4 @@
 - [ ] Demonstrate from a fresh environment; save actual setup issues and fixes.
 - [ ] Document real-hardware gaps: ADC/DMA/timer/peripheral implementation, electrical calibration, physical serial link, analog design and instrument validation.
 - [ ] Produce a three-minute English demo and answer “What did you actually simulate?” precisely.
-- [ ] Learner runs a scenario, changes an alarm limit, diagnoses one damaged frame, and explains raw versus filtered noise and simulation limitations.
-- [ ] Self-review against design/checklist; leave learning-pending items visible. Commit locally and hand over paths.
-
-## Teaching link
-
-Use E1–E8 lessons in `LEARNING_EN_ZH.md`. Protocol, metrics and optical vocabulary must be practised with the actual implementation rather than memorised as unsupported claims.
+- [ ] Review results against the design checklist. Commit locally and hand over paths.

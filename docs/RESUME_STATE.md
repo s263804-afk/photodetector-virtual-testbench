@@ -9,5 +9,4 @@ Known minors: energy precoverage range validation; host strict HELLO field parsi
 
 Release repository: https://github.com/s263804-afk/photodetector-virtual-testbench
 Use the repository commit and delivery manifest for publication/CI status. Keep the
-implementation branch for local history. User learning remains partialS1; E1–E8
-explanations, modification exercises and English retelling remain pending.
+implementation branch for local history.

@@ -1,19 +1,12 @@
 # E2 — Trace an integer moving average
 
-Status: MATERIAL_PREPARED / NOT_TAUGHT. Personal mastery: PENDING_LEARNER.
-
 Read the actual implementation: firmware/core/filter.c and firmware/tests/test_filter.c.
 Walk from input through validation/state/calculation to output; predict a value
 before running the corresponding test. Use scripts/tools.ps1 to select the pinned
 NET10 executable; the word dotnet below means that executable.
 
 Run: scripts/build-host-c.ps1.
-Record the command, real output, changed lines and your explanation. An agent-run
-PASS is technical evidence, not evidence that you personally understand it.
+Record the command, output and changes for comparison.
 
-Your modification exercise: Replace the first three samples with100,300,500; calculate startup outputs before running.
-English retelling task: Describe the ring buffer, running sum and floor division. Why can uint32 hold16 full-scale samples?
-
-Acceptance: run it yourself, explain the result without copying the answer,
-complete the modification and retell in English. Then update LEARNING_PROGRESS.md
-with observed evidence; otherwise leave PENDING_LEARNER visible.
+Exercise: Replace the first three samples with100,300,500; calculate startup outputs before running.
+Review question: Describe the ring buffer, running sum and floor division. Why can uint32 hold16 full-scale samples?

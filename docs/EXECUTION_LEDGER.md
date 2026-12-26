@@ -54,7 +54,7 @@ Ruling: saturation runs before linearity so the excluded60uW point is observed,
 not invented. Cost: report order differs from the design's explanatory numbering.
 Ruling: an external simulator without reset control cannot give overallPASS;
 --manage-simulator is required for the fully verified automatic run.
-E8 IN_PROGRESS: pinned setup, full/fresh reproduction, portfolio/lessons, final review.
+E8 IN_PROGRESS: pinned setup, full/fresh reproduction, documentation, final review.
 
 E8 REPRODUCTION VERIFIED: setup hash checks/locked restore; full46 NET tests, CTest3/3, ARM build, release build0warnings/errors, all6 CLI groups3968tuples. Fresh source/venv/build reproduction passed the same checks; archives/OS/basePython/NuGet cache reused, explicitly scoped. Host UBSan device221 assertions passed. Final whole-branch review pending.
 
@@ -66,6 +66,6 @@ Actual verification incident: concurrent Renode processes contended on global hi
 full suite failed before private --config/history isolation and passed after it.
 Final: minor (deferred): strict exact/unique HELLO protocol/mode field parsing; current
 project firmware advertises exact values, other firmware compatibility remains limited.
-Final: Ruling: physical ADC/analog/timing, remote CI execution, clean OS and personal
-mastery are unvalidated evidence boundaries, not silently completed tasks.
+At this checkpoint, physical ADC and analogue timing, remote CI and a clean OS
+installation were outside the verified scope.
 E8 technically complete; publication remains a separate user-authorized external step.
