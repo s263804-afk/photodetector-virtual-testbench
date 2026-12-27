@@ -1,79 +1,57 @@
-# Photodetector Virtual Test Bench
+# Photodetector firmware test bench
 
-Independent personal portfolio project by **Weitong Liu**, developed with **AI assistance**.
-C11 firmware runs as ARM Cortex-M4 instructions in Renode. A C#/.NET 10 host sends
-synthetic 12-bit samples through the emulated USART2 and checks returned processing
-results against an independently implemented reference.
+**Embedded C · ARM Cortex-M4 · Renode · C# / .NET 10**
 
-**Simulation boundary:** samples enter an explicitly named VIRTUAL_FEED software
-boundary. This project verifies firmware processing and a local automated test
-workflow. It does not validate an ADC peripheral, analog circuit, real photodiode,
-physical serial interface or hardware timing.
+How do you verify a light sensor's firmware before a board is available? This bench runs the ARM firmware in Renode, sends synthetic 12-bit samples over an emulated UART and compares each response with a separate C# reference calculation.
 
-## Results
+[Sample data](reports/example/samples.csv) · [Test results](reports/verification.md) · [Reset bug and fix](docs/bug-report.md) · [GitHub Actions](https://github.com/s263804-afk/photodetector-virtual-testbench/actions)
 
-- 16-sample integer moving average, bounded 512-byte ASCII/CRC16 protocol,
-  state/sequence validation and exact duplicate-request replay.
-- Six ARM-backed scenario groups: dark baseline, light step, linearity, noise,
-  saturation and communication recovery;3968 returned sample tuples.
-- CTest3/3 portable C executables (245+89+221 assertions); NET49/49 unit and actual
-  Renode integration tests at the implementation checkpoint.
-- The saved 1024-point noise vector is checked against separate Python statistics;
-  raw and settled filtered results are reported independently.
-- Faults include dropped responses, fragmented bytes, bad CRC, overflow, all3
-  retries exhausted, cancellation after transmission, disconnect and reset while
-  TCP remains connected. Uncertain operations invalidate the session.
+## What the tests found
 
-Open [the example HTML report](reports/example/report.html),
-[JSON evidence](reports/example/report.json) or [raw/filtered CSV](reports/example/samples.csv).
-A report passes only when all six required groups pass. Missing/interrupted groups
-cannot produce overallPASS. See [verification](reports/verification.md).
+The simulator kept its TCP connection open after a reset, but the firmware stopped answering. The reset had cleared the vector table address. Restoring it at boot let the test runner verify a new session over the same connection.
+
+| Check | Recorded result |
+| --- | --- |
+| Signal processing and recovery | 6 of 6 scenario groups passed across 3,968 sample results |
+| C firmware logic | 3 CTest executables passed, covering 555 assertions |
+| Host and emulator integration | 49 .NET tests passed with no skips |
+
+The scenarios cover a dark baseline, a light step, linearity, noise, saturation and communication recovery. Only a complete run can pass. See the [machine-readable report](reports/example/report.json) or download the [HTML report](reports/example/report.html) to view it locally.
+
+## How it works
+
+The host sends samples through a local TCP bridge to the emulated USART2 peripheral. The C firmware checks message length, CRC and sequence, then calculates a 16-sample integer moving average and flags values at the limits. The host checks returned values and writes CSV, JSON and HTML reports.
+
+The fault tests drop replies, split messages across reads, corrupt checksums and reset the device. Exact retries replay a cached reply. When the result of a command is uncertain, the host invalidates the session.
+
+**Scope** — The ARM instructions run in an emulator. The input bypasses a physical ADC. The results describe firmware and protocol behaviour. Optical accuracy, analogue circuitry and real-time hardware performance still require [bench measurements](docs/hardware-gap.md).
 
 ## Run on Windows x64
 
-Install Python3.12.7, clone/download the complete repository, and open PowerShell
-at this repository root. setup installs the pinned tools into the current user's
-LOCALAPPDATA/PortfolioTools, verifies archive hashes and restores locked packages.
-It does not add system services or change the global PATH. Downloads total about1GB.
-Supply an explicit Python path if the Windows Store alias handles python.
+Install Python 3.12.7 and open PowerShell at the repository root. The [setup script](scripts/setup.ps1) installs pinned tools under `%LOCALAPPDATA%\PortfolioTools` and restores locked packages. Allow about 1 GB for downloads.
 
-    .\scripts\setup.ps1 -Python 'C:\Path\To\Python312\python.exe'
-    .\scripts\verify.ps1
+```powershell
+.\scripts\setup.ps1 -Python 'C:\Path\To\Python312\python.exe'
+.\scripts\verify.ps1
+.\scripts\demo.ps1 -Output reports/my-run
+```
 
-With an already configured environment:
+The demo starts Renode, runs all six groups, writes the reports and stops the simulator.
 
-    .\scripts\demo.ps1
+<details>
+<summary>Run individual scenarios or use an existing simulator</summary>
 
-The demo starts its own headless simulator, runs all scenarios, saves reports and
-stops the simulator. Optional output directory: demo.ps1 -Output reports/my-run.
-The equivalent C# CLI is:
+```powershell
+. .\scripts\tools.ps1
+& $taskDotnet run --project host/PhotoBench.Cli -- run --scenario all --transport tcp --host 127.0.0.1 --port 12345 --output reports/my-run --manage-simulator
+```
 
-    . .\scripts\tools.ps1
-    & $taskDotnet run --project host/PhotoBench.Cli -- run --scenario all --transport tcp --host 127.0.0.1 --port 12345 --output reports/my-run --manage-simulator
+Use a group name or a comma-separated list with `--scenario`. Subsets are marked `INCOMPLETE`. Without `--manage-simulator`, the endpoint must already be running. The host cannot perform the retained-connection reset on an external instance, so that check stays `UNVERIFIED`. Ctrl+C preserves partial results once execution has started.
 
-Without --manage-simulator, the endpoint must already exist; retained-connection
-reset remains UNVERIFIED because that external process is not controlled. Such
-an incomplete communication check cannot yield overallPASS. --scenario accepts
-an individual group or comma-separated groups; partial runs remainINCOMPLETE.
-Ctrl+C saves partial scenario results when execution has begun. An uncertain
-command is never automatically carried into a new logical session.
+</details>
 
-## Architecture
+## Engineering notes
 
-C# optical model / saved fixture → TCP loopback bridge → emulated USART2 →
-ARM C bounded parser → device state machine → integer filter and rail flags →
-C# independent comparison and analysis → JSON/CSV/HTML.
+[Architecture](docs/architecture.md) · [Wire protocol](docs/protocol.md) · [Signal model](docs/model.md) · [Test plan](docs/test-plan.md) · [Platform support](docs/platform-support.md) · [Tool versions](docs/environment.md)
 
-- [Protocol](docs/protocol.md): exact wire bytes, error handling and replay.
-- [Model](docs/model.md): units, quantisation, noise and fit exclusions.
-- [Platform](docs/platform-support.md): actual memory/peripheral subset.
-- [Hardware gaps](docs/hardware-gap.md): what physical validation would require.
-- [Environment](docs/environment.md): versions, official sources and setup issues.
-- [Test plan](docs/test-plan.md), [actual bug report](docs/bug-report.md).
-- [English demo](docs/DEMO_EN.md), [CV entry](docs/CV_ENTRY_EN.md).
-- [Project contributions and AI assistance](docs/AI_ASSISTANCE.md).
-
-Renode1.17.0's portable bundle includes an oldNET8.0.10 runtime. Our C# host uses
-NET10.0.15; the simulator vendor runtime is a separate documented dependency gap.
-No substitute runtime has been silently applied. Both simulator control and UART
-remain local. Tool binaries and caches are not redistributed in this repository.
+Renode 1.17.0 bundles a separate .NET 8.0.10 runtime. The host uses .NET 10.0.15. Both simulator control and the UART bridge stay on the local machine.

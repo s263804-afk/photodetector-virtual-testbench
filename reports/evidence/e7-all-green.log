@@ -1,10 +1,10 @@
 # English publication excerpt; not a verbatim local transcript.
 # Localized labels were translated and untranslated lines omitted.
 # Original transcript SHA256: f6441d80457a971ea5884b37ace97798feb8cc9f2910f9712adb510fa79b8d08
-  PhotoBench.Core -> C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Core\bin\Debug\net10.0\PhotoBench.Core.dll
-  PhotoBench.Cli -> C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Cli\bin\Debug\net10.0\photo-bench.dll
-  PhotoBench.Tests -> C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\bin\Debug\net10.0\PhotoBench.Tests.dll
-C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\bin\Debug\net10.0\PhotoBench.Tests.dll (.NETCoreApp,Version=v10.0) test run
+  PhotoBench.Core -> WORKSPACE\host\PhotoBench.Core\bin\Debug\net10.0\PhotoBench.Core.dll
+  PhotoBench.Cli -> WORKSPACE\host\PhotoBench.Cli\bin\Debug\net10.0\photo-bench.dll
+  PhotoBench.Tests -> WORKSPACE\host\PhotoBench.Tests\bin\Debug\net10.0\PhotoBench.Tests.dll
+WORKSPACE\host\PhotoBench.Tests\bin\Debug\net10.0\PhotoBench.Tests.dll (.NETCoreApp,Version=v10.0) test run
 A total of 1 test files matched the specified pattern.
 
 Passed! - Failed:     0,Passed:    46,Skipped:     0,Total:    46,Duration: 21 s - PhotoBench.Tests.dll (net10.0)

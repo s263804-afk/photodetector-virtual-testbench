@@ -1,9 +1,9 @@
 # English publication excerpt; not a verbatim local transcript.
 # Localized labels were translated and untranslated lines omitted.
 # Original transcript SHA256: 156f97f71e5d52c33560507f23834d0ea73b2b781d29609f2a6cdaae75374f7a
-  PhotoBench.Core -> C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Core\bin\Debug\net10.0\PhotoBench.Core.dll
-  PhotoBench.Tests -> C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\bin\Debug\net10.0\PhotoBench.Tests.dll
-C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\bin\Debug\net10.0\PhotoBench.Tests.dll (.NETCoreApp,Version=v10.0) test run
+  PhotoBench.Core -> WORKSPACE\host\PhotoBench.Core\bin\Debug\net10.0\PhotoBench.Core.dll
+  PhotoBench.Tests -> WORKSPACE\host\PhotoBench.Tests\bin\Debug\net10.0\PhotoBench.Tests.dll
+WORKSPACE\host\PhotoBench.Tests\bin\Debug\net10.0\PhotoBench.Tests.dll (.NETCoreApp,Version=v10.0) test run
 A total of 1 test files matched the specified pattern.
 
 Passed! - Failed:     0,Passed:     3,Skipped:     0,Total:     3,Duration: 22 s - PhotoBench.Tests.dll (net10.0)

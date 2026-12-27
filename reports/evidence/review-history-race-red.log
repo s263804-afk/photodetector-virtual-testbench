@@ -3,9 +3,9 @@
 # Original transcript SHA256: eb0afb0cb6a624f5f963a62702249e3186cc2b9774a2fe195c4293fd06e938a4
 -- Configuring done (0.7s)
 -- Generating done (0.0s)
--- Build files have been written to: C:/Users/ROG/Documents/ChatGPT/SQL, STM32/projects/photodetector-virtual-testbench/build/host
+-- Build files have been written to: WORKSPACE/build/host
 ninja: no work to do.
-Test project C:/Users/ROG/Documents/ChatGPT/SQL, STM32/projects/photodetector-virtual-testbench/build/host
+Test project WORKSPACE/build/host
     Start 1: filter
 1/3 Test #1: filter ...........................   Passed    0.06 sec
     Start 2: protocol
@@ -18,25 +18,25 @@ Test project C:/Users/ROG/Documents/ChatGPT/SQL, STM32/projects/photodetector-vi
 Total Test time (real) =   0.28 sec
 -- Configuring done (0.1s)
 -- Generating done (0.0s)
--- Build files have been written to: C:/Users/ROG/Documents/ChatGPT/SQL, STM32/projects/photodetector-virtual-testbench/build/arm
+-- Build files have been written to: WORKSPACE/build/arm
 ninja: no work to do.
   Determining projects to restore...
   All projects are up-to-date for restore.
-  PhotoBench.Core -> C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Core\bin\Debug\net10.0\PhotoBench.Core.dll
-  PhotoBench.Cli -> C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Cli\bin\Debug\net10.0\photo-bench.dll
-  PhotoBench.Tests -> C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\bin\Debug\net10.0\PhotoBench.Tests.dll
-C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\bin\Debug\net10.0\PhotoBench.Tests.dll (.NETCoreApp,Version=v10.0) test run
+  PhotoBench.Core -> WORKSPACE\host\PhotoBench.Core\bin\Debug\net10.0\PhotoBench.Core.dll
+  PhotoBench.Cli -> WORKSPACE\host\PhotoBench.Cli\bin\Debug\net10.0\photo-bench.dll
+  PhotoBench.Tests -> WORKSPACE\host\PhotoBench.Tests\bin\Debug\net10.0\PhotoBench.Tests.dll
+WORKSPACE\host\PhotoBench.Tests\bin\Debug\net10.0\PhotoBench.Tests.dll (.NETCoreApp,Version=v10.0) test run
 A total of 1 test files matched the specified pattern.
 [xUnit.net 00:00:08.96]     PhotoBench.Tests.ArmIntegrationTests.ActualArmFirmwarePassesTcpFaultAndRetainedConnectionResetChecks [FAIL]
   Failed PhotoBench.Tests.ArmIntegrationTests.ActualArmFirmwarePassesTcpFaultAndRetainedConnectionResetChecks [8 s]
   Error message:
-   System.IO.IOException : Renode did not boot: [14:58:49.6857] [INFO] Loaded monitor commands from: C:\Users\ROG\AppData\Local\PortfolioTools\renode-1.17.0\renode_1.17.0-portable\scripts/monitor.py
+   System.IO.IOException : Renode did not boot: [14:58:49.6857] [INFO] Loaded monitor commands from: USER_HOME\AppData\Local\PortfolioTools\renode-1.17.0\renode_1.17.0-portable\scripts/monitor.py
 Renode, version 1.17.0 (1.17.0+20260906gitf1dd1b4af)
 
 
 (monitor) i $CWD/simulation/platform.resc
 
-[14:58:49.7158] [ERROR] The process cannot access the file 'C:\Users\ROG\AppData\Roaming\renode\history' because it is being used by another process.
+[14:58:49.7158] [ERROR] The process cannot access the file 'USER_HOME\AppData\Roaming\renode\history' because it is being used by another process.
 
        at Microsoft.Win32.SafeHandles.SafeFileHandle.CreateFile(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options)
 
@@ -65,7 +65,7 @@ Renode, version 1.17.0 (1.17.0+20260906gitf1dd1b4af)
        at Antmicro.Renode.UI.CommandLineInterface.<>c__DisplayClass0_1.<Run>b__3(Object x)
 
     
-Unhandled exception. System.IO.IOException: The process cannot access the file 'C:\Users\ROG\AppData\Roaming\renode\history' because it is being used by another process.
+Unhandled exception. System.IO.IOException: The process cannot access the file 'USER_HOME\AppData\Roaming\renode\history' because it is being used by another process.
    at Microsoft.Win32.SafeHandles.SafeFileHandle.CreateFile(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options)
    at Microsoft.Win32.SafeHandles.SafeFileHandle.Open(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
    at System.IO.Strategies.OSFileStreamStrategy..ctor(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
@@ -80,11 +80,11 @@ Unhandled exception. System.IO.IOException: The process cannot access the file '
    at AntShell.Shell.Start(Boolean stopOnError)
    at Antmicro.Renode.UI.CommandLineInterface.<>c__DisplayClass0_1.<Run>b__3(Object x)
   Stack trace:
-     at PhotoBench.Core.Simulation.RenodeRunner.StartAsync(String root, String evidenceDirectory, Int32 port, CancellationToken cancellationToken) in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Core\Simulation\RenodeRunner.cs:line 69
-   at PhotoBench.Core.Simulation.RenodeRunner.StartAsync(String root, String evidenceDirectory, Int32 port, CancellationToken cancellationToken) in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Core\Simulation\RenodeRunner.cs:line 79
-   at PhotoBench.Tests.ArmIntegrationTests.ActualArmFirmwarePassesTcpFaultAndRetainedConnectionResetChecks() in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\ArmIntegrationTests.cs:line 20
+     at PhotoBench.Core.Simulation.RenodeRunner.StartAsync(String root, String evidenceDirectory, Int32 port, CancellationToken cancellationToken) in WORKSPACE\host\PhotoBench.Core\Simulation\RenodeRunner.cs:line 69
+   at PhotoBench.Core.Simulation.RenodeRunner.StartAsync(String root, String evidenceDirectory, Int32 port, CancellationToken cancellationToken) in WORKSPACE\host\PhotoBench.Core\Simulation\RenodeRunner.cs:line 79
+   at PhotoBench.Tests.ArmIntegrationTests.ActualArmFirmwarePassesTcpFaultAndRetainedConnectionResetChecks() in WORKSPACE\host\PhotoBench.Tests\ArmIntegrationTests.cs:line 20
 --- End of stack trace from previous location ---
-Warning: Overwriting results file: C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\reports\evidence\test-results\verification.trx
-Results file: C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\reports\evidence\test-results\verification.trx
+Warning: Overwriting results file: WORKSPACE\reports\evidence\test-results\verification.trx
+Results file: WORKSPACE\reports\evidence\test-results\verification.trx
 
 Failed!  - Failed:     1,Passed:    48,Skipped:     0,Total:    49,Duration: 26 s - PhotoBench.Tests.dll (net10.0)

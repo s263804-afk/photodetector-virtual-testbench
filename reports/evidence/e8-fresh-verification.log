@@ -4,12 +4,12 @@
 -- The C compiler identification is Clang 22.1.8
 -- Detecting C compiler ABI info
 -- Detecting C compiler ABI info - done
--- Check for working C compiler: C:/Users/ROG/AppData/Local/PortfolioTools/zig-0.17.1/zig-x86_64-windows-0.17.1/zig.exe - skipped
+-- Check for working C compiler: USER_HOME/AppData/Local/PortfolioTools/zig-0.17.1/zig-x86_64-windows-0.17.1/zig.exe - skipped
 -- Detecting C compile features
 -- Detecting C compile features - done
 -- Configuring done (22.1s)
 -- Generating done (0.0s)
--- Build files have been written to: C:/Users/ROG/Documents/ChatGPT/SQL, STM32/projects/photodetector-virtual-testbench/.local/fresh-551ea13be9a34b62a362e56cd239f42b/build/host
+-- Build files have been written to: WORKSPACE/.local/fresh-551ea13be9a34b62a362e56cd239f42b/build/host
 [1/9] Building C object CMakeFiles/photo-core.dir/core/filter.c.obj
 [2/9] Building C object CMakeFiles/test-filter.dir/tests/test_filter.c.obj
 [3/9] Building C object CMakeFiles/test-protocol.dir/tests/test_protocol.c.obj
@@ -19,7 +19,7 @@
 [7/9] Linking C executable test-filter.exe
 [8/9] Linking C executable test-protocol.exe
 [9/9] Linking C executable test-device.exe
-Test project C:/Users/ROG/Documents/ChatGPT/SQL, STM32/projects/photodetector-virtual-testbench/.local/fresh-551ea13be9a34b62a362e56cd239f42b/build/host
+Test project WORKSPACE/.local/fresh-551ea13be9a34b62a362e56cd239f42b/build/host
     Start 1: filter
 1/3 Test #1: filter ...........................   Passed    0.12 sec
     Start 2: protocol
@@ -33,14 +33,14 @@ Total Test time (real) =   0.36 sec
 -- The C compiler identification is GNU 14.3.1
 -- Detecting C compiler ABI info
 -- Detecting C compiler ABI info - done
--- Check for working C compiler: C:/Users/ROG/AppData/Local/PortfolioTools/arm-14.3.rel1/bin/arm-none-eabi-gcc.exe - skipped
+-- Check for working C compiler: USER_HOME/AppData/Local/PortfolioTools/arm-14.3.rel1/bin/arm-none-eabi-gcc.exe - skipped
 -- Detecting C compile features
 -- Detecting C compile features - done
 -- The ASM compiler identification is GNU
--- Found assembler: C:/Users/ROG/AppData/Local/PortfolioTools/arm-14.3.rel1/bin/arm-none-eabi-gcc.exe
+-- Found assembler: USER_HOME/AppData/Local/PortfolioTools/arm-14.3.rel1/bin/arm-none-eabi-gcc.exe
 -- Configuring done (0.5s)
 -- Generating done (0.0s)
--- Build files have been written to: C:/Users/ROG/Documents/ChatGPT/SQL, STM32/projects/photodetector-virtual-testbench/.local/fresh-551ea13be9a34b62a362e56cd239f42b/build/arm
+-- Build files have been written to: WORKSPACE/.local/fresh-551ea13be9a34b62a362e56cd239f42b/build/arm
 [1/11] Building ASM object CMakeFiles/photo-smoke.dir/platform/stm32/startup.S.obj
 [2/11] Building ASM object CMakeFiles/photo-firmware.dir/platform/stm32/startup.S.obj
 [3/11] Building C object CMakeFiles/photo-smoke.dir/platform/stm32/smoke.c.obj
@@ -54,17 +54,17 @@ Total Test time (real) =   0.36 sec
 [11/11] Linking C executable photo-firmware.elf
   Determining projects to restore...
   All projects are up-to-date for restore.
-  PhotoBench.Core -> C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\.local\fresh-551ea13be9a34b62a362e56cd239f42b\host\PhotoBench.Core\bin\Debug\net10.0\PhotoBench.Core.dll
-  PhotoBench.Cli -> C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\.local\fresh-551ea13be9a34b62a362e56cd239f42b\host\PhotoBench.Cli\bin\Debug\net10.0\photo-bench.dll
-  PhotoBench.Tests -> C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\.local\fresh-551ea13be9a34b62a362e56cd239f42b\host\PhotoBench.Tests\bin\Debug\net10.0\PhotoBench.Tests.dll
-C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\.local\fresh-551ea13be9a34b62a362e56cd239f42b\host\PhotoBench.Tests\bin\Debug\net10.0\PhotoBench.Tests.dll (.NETCoreApp,Version=v10.0) test run
+  PhotoBench.Core -> WORKSPACE\.local\fresh-551ea13be9a34b62a362e56cd239f42b\host\PhotoBench.Core\bin\Debug\net10.0\PhotoBench.Core.dll
+  PhotoBench.Cli -> WORKSPACE\.local\fresh-551ea13be9a34b62a362e56cd239f42b\host\PhotoBench.Cli\bin\Debug\net10.0\photo-bench.dll
+  PhotoBench.Tests -> WORKSPACE\.local\fresh-551ea13be9a34b62a362e56cd239f42b\host\PhotoBench.Tests\bin\Debug\net10.0\PhotoBench.Tests.dll
+WORKSPACE\.local\fresh-551ea13be9a34b62a362e56cd239f42b\host\PhotoBench.Tests\bin\Debug\net10.0\PhotoBench.Tests.dll (.NETCoreApp,Version=v10.0) test run
 A total of 1 test files matched the specified pattern.
-Results file: C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\.local\fresh-551ea13be9a34b62a362e56cd239f42b\reports\evidence\test-results\verification.trx
+Results file: WORKSPACE\.local\fresh-551ea13be9a34b62a362e56cd239f42b\reports\evidence\test-results\verification.trx
 
 Passed! - Failed:     0,Passed:    49,Skipped:     0,Total:    49,Duration: 22 s - PhotoBench.Tests.dll (net10.0)
-  PhotoBench.Core -> C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\.local\fresh-551ea13be9a34b62a362e56cd239f42b\host\PhotoBench.Core\bin\Release\net10.0\PhotoBench.Core.dll
-  PhotoBench.Cli -> C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\.local\fresh-551ea13be9a34b62a362e56cd239f42b\host\PhotoBench.Cli\bin\Release\net10.0\photo-bench.dll
-  PhotoBench.Tests -> C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\.local\fresh-551ea13be9a34b62a362e56cd239f42b\host\PhotoBench.Tests\bin\Release\net10.0\PhotoBench.Tests.dll
+  PhotoBench.Core -> WORKSPACE\.local\fresh-551ea13be9a34b62a362e56cd239f42b\host\PhotoBench.Core\bin\Release\net10.0\PhotoBench.Core.dll
+  PhotoBench.Cli -> WORKSPACE\.local\fresh-551ea13be9a34b62a362e56cd239f42b\host\PhotoBench.Cli\bin\Release\net10.0\photo-bench.dll
+  PhotoBench.Tests -> WORKSPACE\.local\fresh-551ea13be9a34b62a362e56cd239f42b\host\PhotoBench.Tests\bin\Release\net10.0\PhotoBench.Tests.dll
 
 Build succeeded.
     0 Warning(s)
@@ -77,4 +77,4 @@ noise: PASS — Every raw/filtered/flag tuple matched the independent reference.
 saturation: PASS — Every raw/filtered/flag tuple matched the independent reference.
 linearity: PASS — Every raw/filtered/flag tuple matched the independent reference.
 communication_recovery: PASS — Deliberate byte-delivery faults on actual C#↔TCP↔ARM path; reset preserves TCP.
-Overall: PASS; 3968 UART results; C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\.local\fresh-551ea13be9a34b62a362e56cd239f42b\reports\example\report.html
+Overall: PASS; 3968 UART results; WORKSPACE\.local\fresh-551ea13be9a34b62a362e56cd239f42b\reports\example\report.html

@@ -1,22 +1,22 @@
 # English publication excerpt; not a verbatim local transcript.
 # Localized labels were translated and untranslated lines omitted.
 # Original transcript SHA256: 37e8ffa5a1ab35b594ab320daed723a8a213cad5cd6cb03f961d27a5bc553050
-  PhotoBench.Core -> C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Core\bin\Debug\net10.0\PhotoBench.Core.dll
-  PhotoBench.Tests -> C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\bin\Debug\net10.0\PhotoBench.Tests.dll
-C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\bin\Debug\net10.0\PhotoBench.Tests.dll (.NETCoreApp,Version=v10.0) test run
+  PhotoBench.Core -> WORKSPACE\host\PhotoBench.Core\bin\Debug\net10.0\PhotoBench.Core.dll
+  PhotoBench.Tests -> WORKSPACE\host\PhotoBench.Tests\bin\Debug\net10.0\PhotoBench.Tests.dll
+WORKSPACE\host\PhotoBench.Tests\bin\Debug\net10.0\PhotoBench.Tests.dll (.NETCoreApp,Version=v10.0) test run
 A total of 1 test files matched the specified pattern.
 [xUnit.net 00:00:10.77]     PhotoBench.Tests.ArmIntegrationTests.ActualArmFirmwarePassesTcpFaultAndRetainedConnectionResetChecks [FAIL]
   Failed PhotoBench.Tests.ArmIntegrationTests.ActualArmFirmwarePassesTcpFaultAndRetainedConnectionResetChecks [10 s]
   Error message:
    PhotoBench.Core.Session.SessionInterruptedException : RETRIES_EXHAUSTED
   Stack trace:
-     at PhotoBench.Core.Session.DeviceSession.ExchangeAsync(Frame request, CancellationToken cancellationToken) in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Core\Session\DeviceSession.cs:line 114
-   at PhotoBench.Core.Session.DeviceSession.OpenAsync(CancellationToken cancellationToken) in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Core\Session\DeviceSession.cs:line 39
-   at PhotoBench.Core.Session.DeviceSession.OpenAsync(CancellationToken cancellationToken) in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Core\Session\DeviceSession.cs:line 50
-   at PhotoBench.Core.Diagnostics.CommunicationChecks.RunAsync(String host, Int32 port, RenodeRunner simulator, CancellationToken cancellationToken) in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Core\Diagnostics\CommunicationChecks.cs:line 103
-   at PhotoBench.Core.Diagnostics.CommunicationChecks.RunAsync(String host, Int32 port, RenodeRunner simulator, CancellationToken cancellationToken) in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Core\Diagnostics\CommunicationChecks.cs:line 107
-   at PhotoBench.Tests.ArmIntegrationTests.ActualArmFirmwarePassesTcpFaultAndRetainedConnectionResetChecks() in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\ArmIntegrationTests.cs:line 21
-   at PhotoBench.Tests.ArmIntegrationTests.ActualArmFirmwarePassesTcpFaultAndRetainedConnectionResetChecks() in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\ArmIntegrationTests.cs:line 31
+     at PhotoBench.Core.Session.DeviceSession.ExchangeAsync(Frame request, CancellationToken cancellationToken) in WORKSPACE\host\PhotoBench.Core\Session\DeviceSession.cs:line 114
+   at PhotoBench.Core.Session.DeviceSession.OpenAsync(CancellationToken cancellationToken) in WORKSPACE\host\PhotoBench.Core\Session\DeviceSession.cs:line 39
+   at PhotoBench.Core.Session.DeviceSession.OpenAsync(CancellationToken cancellationToken) in WORKSPACE\host\PhotoBench.Core\Session\DeviceSession.cs:line 50
+   at PhotoBench.Core.Diagnostics.CommunicationChecks.RunAsync(String host, Int32 port, RenodeRunner simulator, CancellationToken cancellationToken) in WORKSPACE\host\PhotoBench.Core\Diagnostics\CommunicationChecks.cs:line 103
+   at PhotoBench.Core.Diagnostics.CommunicationChecks.RunAsync(String host, Int32 port, RenodeRunner simulator, CancellationToken cancellationToken) in WORKSPACE\host\PhotoBench.Core\Diagnostics\CommunicationChecks.cs:line 107
+   at PhotoBench.Tests.ArmIntegrationTests.ActualArmFirmwarePassesTcpFaultAndRetainedConnectionResetChecks() in WORKSPACE\host\PhotoBench.Tests\ArmIntegrationTests.cs:line 21
+   at PhotoBench.Tests.ArmIntegrationTests.ActualArmFirmwarePassesTcpFaultAndRetainedConnectionResetChecks() in WORKSPACE\host\PhotoBench.Tests\ArmIntegrationTests.cs:line 31
 --- End of stack trace from previous location ---
 
 Failed!  - Failed:     1,Passed:     0,Skipped:     0,Total:     1,Duration: 10 s - PhotoBench.Tests.dll (net10.0)

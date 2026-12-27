@@ -1,10 +1,10 @@
-[15:01:02.7413] [INFO] Loaded monitor commands from: C:\Users\ROG\AppData\Local\PortfolioTools\renode-1.17.0\renode_1.17.0-portable\scripts/monitor.py
+[15:01:02.7413] [INFO] Loaded monitor commands from: USER_HOME\AppData\Local\PortfolioTools\renode-1.17.0\renode_1.17.0-portable\scripts/monitor.py
 Renode, version 1.17.0 (1.17.0+20260906gitf1dd1b4af)
 
 
 (monitor) i $CWD/simulation/platform.resc
 
-[15:01:02.8234] [INFO] Including script(s): C:\Users\ROG\AppData\Local\PortfolioTools\photobench-runs\6e74552909414ccab4b44851c029a57b\simulation\platform.resc
+[15:01:02.8234] [INFO] Including script(s): USER_HOME\AppData\Local\PortfolioTools\photobench-runs\6e74552909414ccab4b44851c029a57b\simulation\platform.resc
 [15:01:03.7530] [INFO] System bus created.
 [15:01:04.5045] [INFO] sysbus: Loading block of 3448 bytes length at 0x8000000.
 [15:01:04.5119] [INFO] sysbus: Loading block of 1636 bytes length at 0x8000D78.

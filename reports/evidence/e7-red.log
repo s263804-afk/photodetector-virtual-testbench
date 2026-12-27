@@ -1,34 +1,34 @@
 # English publication excerpt; not a verbatim local transcript.
 # Localized labels were translated and untranslated lines omitted.
 # Original transcript SHA256: d60ad77c31b2919068e71f7c898dced3570985cda13570fb36ef5154583bb689
-  PhotoBench.Core -> C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Core\bin\Debug\net10.0\PhotoBench.Core.dll
-  PhotoBench.Tests -> C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\bin\Debug\net10.0\PhotoBench.Tests.dll
-C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\bin\Debug\net10.0\PhotoBench.Tests.dll (.NETCoreApp,Version=v10.0) test run
+  PhotoBench.Core -> WORKSPACE\host\PhotoBench.Core\bin\Debug\net10.0\PhotoBench.Core.dll
+  PhotoBench.Tests -> WORKSPACE\host\PhotoBench.Tests\bin\Debug\net10.0\PhotoBench.Tests.dll
+WORKSPACE\host\PhotoBench.Tests\bin\Debug\net10.0\PhotoBench.Tests.dll (.NETCoreApp,Version=v10.0) test run
 A total of 1 test files matched the specified pattern.
 [xUnit.net 00:00:00.25]     PhotoBench.Tests.ReportTests.ExportHasTraceableSchemaCsvAndHtml [FAIL]
   Failed PhotoBench.Tests.ReportTests.ExportHasTraceableSchemaCsvAndHtml [16 ms]
   Error message:
    System.NotImplementedException : The method or operation is not implemented.
   Stack trace:
-     at PhotoBench.Core.Reporting.ReportWriter.WriteAsync(BenchReport report, String outputDirectory, CancellationToken cancellationToken) in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Core\Reporting\BenchReport.cs:line 23
-   at PhotoBench.Tests.ReportTests.ExportHasTraceableSchemaCsvAndHtml() in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\ReportTests.cs:line 36
+     at PhotoBench.Core.Reporting.ReportWriter.WriteAsync(BenchReport report, String outputDirectory, CancellationToken cancellationToken) in WORKSPACE\host\PhotoBench.Core\Reporting\BenchReport.cs:line 23
+   at PhotoBench.Tests.ReportTests.ExportHasTraceableSchemaCsvAndHtml() in WORKSPACE\host\PhotoBench.Tests\ReportTests.cs:line 36
 --- End of stack trace from previous location ---
 [xUnit.net 00:00:03.80]     PhotoBench.Tests.ReportTests.AllScenariosRunAgainstActualArmAndPassIndependentLimits [FAIL]
   Failed PhotoBench.Tests.ReportTests.AllScenariosRunAgainstActualArmAndPassIndependentLimits [3 s]
   Error message:
    System.NotImplementedException : The method or operation is not implemented.
   Stack trace:
-     at PhotoBench.Core.Reporting.ScenarioRunner.RunAsync(IEnumerable`1 selected, CancellationToken cancellationToken) in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Core\Reporting\ScenarioRunner.cs:line 12
-   at PhotoBench.Tests.ReportTests.AllScenariosRunAgainstActualArmAndPassIndependentLimits() in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\ReportTests.cs:line 56
-   at PhotoBench.Tests.ReportTests.AllScenariosRunAgainstActualArmAndPassIndependentLimits() in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\ReportTests.cs:line 60
+     at PhotoBench.Core.Reporting.ScenarioRunner.RunAsync(IEnumerable`1 selected, CancellationToken cancellationToken) in WORKSPACE\host\PhotoBench.Core\Reporting\ScenarioRunner.cs:line 12
+   at PhotoBench.Tests.ReportTests.AllScenariosRunAgainstActualArmAndPassIndependentLimits() in WORKSPACE\host\PhotoBench.Tests\ReportTests.cs:line 56
+   at PhotoBench.Tests.ReportTests.AllScenariosRunAgainstActualArmAndPassIndependentLimits() in WORKSPACE\host\PhotoBench.Tests\ReportTests.cs:line 60
 --- End of stack trace from previous location ---
 [xUnit.net 00:00:03.81]     PhotoBench.Tests.ReportTests.MissingInterruptedFailedAndDuplicateScenariosCannotPass [FAIL]
   Failed PhotoBench.Tests.ReportTests.MissingInterruptedFailedAndDuplicateScenariosCannotPass [< 1 ms]
   Error message:
    System.NotImplementedException : The method or operation is not implemented.
   Stack trace:
-     at PhotoBench.Core.Reporting.BenchReport.get_OverallVerdict() in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Core\Reporting\BenchReport.cs:line 17
-   at PhotoBench.Tests.ReportTests.MissingInterruptedFailedAndDuplicateScenariosCannotPass() in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\ReportTests.cs:line 20
+     at PhotoBench.Core.Reporting.BenchReport.get_OverallVerdict() in WORKSPACE\host\PhotoBench.Core\Reporting\BenchReport.cs:line 17
+   at PhotoBench.Tests.ReportTests.MissingInterruptedFailedAndDuplicateScenariosCannotPass() in WORKSPACE\host\PhotoBench.Tests\ReportTests.cs:line 20
    at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
    at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
 

@@ -9,5 +9,5 @@ Still required for a physical product: photodiode/analog front-end selection and
 schematic; power/bias/protection; real ADC sampling and reference accuracy; timer,
 DMA and interrupts; physical UART/USB transport; electrical signal integrity;
 instrument-backed calibration, temperature/noise tests and timing measurements.
-The positive0.060V/uW model slope is an assumed effective polarity, not a validated
+The positive 0.060 V/µW model slope is an assumed effective polarity, not a validated
 TIA circuit. No measured optical sensitivity, bandwidth, BER or throughput claim.

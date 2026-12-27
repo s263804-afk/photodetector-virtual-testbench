@@ -1,10 +1,10 @@
 # English publication excerpt; not a verbatim local transcript.
 # Localized labels were translated and untranslated lines omitted.
 # Original transcript SHA256: ed17812d35575c503ecbba2487bbc4dcc86d9baf5ba33342dcc364577e2076e4
-  PhotoBench.Core -> C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Core\bin\Debug\net10.0\PhotoBench.Core.dll
-  PhotoBench.Cli -> C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Cli\bin\Debug\net10.0\photo-bench.dll
-  PhotoBench.Tests -> C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\bin\Debug\net10.0\PhotoBench.Tests.dll
-C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\bin\Debug\net10.0\PhotoBench.Tests.dll (.NETCoreApp,Version=v10.0) test run
+  PhotoBench.Core -> WORKSPACE\host\PhotoBench.Core\bin\Debug\net10.0\PhotoBench.Core.dll
+  PhotoBench.Cli -> WORKSPACE\host\PhotoBench.Cli\bin\Debug\net10.0\photo-bench.dll
+  PhotoBench.Tests -> WORKSPACE\host\PhotoBench.Tests\bin\Debug\net10.0\PhotoBench.Tests.dll
+WORKSPACE\host\PhotoBench.Tests\bin\Debug\net10.0\PhotoBench.Tests.dll (.NETCoreApp,Version=v10.0) test run
 A total of 1 test files matched the specified pattern.
 [xUnit.net 00:00:02.81]     PhotoBench.Tests.ReviewRegressionTests.RefusedEndpointProducesFailureReportBeforeAnyTransmission [FAIL]
   Failed PhotoBench.Tests.ReviewRegressionTests.RefusedEndpointProducesFailureReportBeforeAnyTransmission [2 s]
@@ -14,15 +14,15 @@ A total of 1 test files matched the specified pattern.
      at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
    at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
    at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
-   at PhotoBench.Core.Transport.TcpTransport.ConnectAsync(CancellationToken cancellationToken) in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Core\Transport\TcpTransport.cs:line 11
-   at PhotoBench.Core.Session.DeviceSession.OpenAsync(CancellationToken cancellationToken) in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Core\Session\DeviceSession.cs:line 38
-   at PhotoBench.Core.Session.DeviceSession.OpenAsync(CancellationToken cancellationToken) in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Core\Session\DeviceSession.cs:line 50
-   at PhotoBench.Core.Reporting.ScenarioRunner.<>c__DisplayClass8_0.<<RunAsync>g__Capture|0>d.MoveNext() in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Core\Reporting\ScenarioRunner.cs:line 35
+   at PhotoBench.Core.Transport.TcpTransport.ConnectAsync(CancellationToken cancellationToken) in WORKSPACE\host\PhotoBench.Core\Transport\TcpTransport.cs:line 11
+   at PhotoBench.Core.Session.DeviceSession.OpenAsync(CancellationToken cancellationToken) in WORKSPACE\host\PhotoBench.Core\Session\DeviceSession.cs:line 38
+   at PhotoBench.Core.Session.DeviceSession.OpenAsync(CancellationToken cancellationToken) in WORKSPACE\host\PhotoBench.Core\Session\DeviceSession.cs:line 50
+   at PhotoBench.Core.Reporting.ScenarioRunner.<>c__DisplayClass8_0.<<RunAsync>g__Capture|0>d.MoveNext() in WORKSPACE\host\PhotoBench.Core\Reporting\ScenarioRunner.cs:line 35
 --- End of stack trace from previous location ---
-   at PhotoBench.Core.Reporting.ScenarioRunner.<>c__DisplayClass8_0.<<RunAsync>g__Capture|0>d.MoveNext() in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Core\Reporting\ScenarioRunner.cs:line 72
+   at PhotoBench.Core.Reporting.ScenarioRunner.<>c__DisplayClass8_0.<<RunAsync>g__Capture|0>d.MoveNext() in WORKSPACE\host\PhotoBench.Core\Reporting\ScenarioRunner.cs:line 72
 --- End of stack trace from previous location ---
-   at PhotoBench.Core.Reporting.ScenarioRunner.RunAsync(IEnumerable`1 selected, CancellationToken cancellationToken) in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Core\Reporting\ScenarioRunner.cs:line 86
-   at PhotoBench.Tests.ReviewRegressionTests.RefusedEndpointProducesFailureReportBeforeAnyTransmission() in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\ReviewRegressionTests.cs:line 16
+   at PhotoBench.Core.Reporting.ScenarioRunner.RunAsync(IEnumerable`1 selected, CancellationToken cancellationToken) in WORKSPACE\host\PhotoBench.Core\Reporting\ScenarioRunner.cs:line 86
+   at PhotoBench.Tests.ReviewRegressionTests.RefusedEndpointProducesFailureReportBeforeAnyTransmission() in WORKSPACE\host\PhotoBench.Tests\ReviewRegressionTests.cs:line 16
 --- End of stack trace from previous location ---
 [xUnit.net 00:00:04.90]     PhotoBench.Tests.ReviewRegressionTests.RefusalAfterCompletedScenarioPreservesItsSamplesAndTrace [FAIL]
   Failed PhotoBench.Tests.ReviewRegressionTests.RefusalAfterCompletedScenarioPreservesItsSamplesAndTrace [2 s]
@@ -32,16 +32,16 @@ A total of 1 test files matched the specified pattern.
      at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
    at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource.GetResult(Int16 token)
    at System.Net.Sockets.TcpClient.CompleteConnectAsync(ValueTask task)
-   at PhotoBench.Core.Transport.TcpTransport.ConnectAsync(CancellationToken cancellationToken) in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Core\Transport\TcpTransport.cs:line 11
-   at PhotoBench.Core.Session.DeviceSession.OpenAsync(CancellationToken cancellationToken) in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Core\Session\DeviceSession.cs:line 38
-   at PhotoBench.Core.Session.DeviceSession.OpenAsync(CancellationToken cancellationToken) in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Core\Session\DeviceSession.cs:line 50
-   at PhotoBench.Core.Reporting.ScenarioRunner.<>c__DisplayClass8_0.<<RunAsync>g__Capture|0>d.MoveNext() in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Core\Reporting\ScenarioRunner.cs:line 35
+   at PhotoBench.Core.Transport.TcpTransport.ConnectAsync(CancellationToken cancellationToken) in WORKSPACE\host\PhotoBench.Core\Transport\TcpTransport.cs:line 11
+   at PhotoBench.Core.Session.DeviceSession.OpenAsync(CancellationToken cancellationToken) in WORKSPACE\host\PhotoBench.Core\Session\DeviceSession.cs:line 38
+   at PhotoBench.Core.Session.DeviceSession.OpenAsync(CancellationToken cancellationToken) in WORKSPACE\host\PhotoBench.Core\Session\DeviceSession.cs:line 50
+   at PhotoBench.Core.Reporting.ScenarioRunner.<>c__DisplayClass8_0.<<RunAsync>g__Capture|0>d.MoveNext() in WORKSPACE\host\PhotoBench.Core\Reporting\ScenarioRunner.cs:line 35
 --- End of stack trace from previous location ---
-   at PhotoBench.Core.Reporting.ScenarioRunner.<>c__DisplayClass8_0.<<RunAsync>g__Capture|0>d.MoveNext() in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Core\Reporting\ScenarioRunner.cs:line 72
+   at PhotoBench.Core.Reporting.ScenarioRunner.<>c__DisplayClass8_0.<<RunAsync>g__Capture|0>d.MoveNext() in WORKSPACE\host\PhotoBench.Core\Reporting\ScenarioRunner.cs:line 72
 --- End of stack trace from previous location ---
-   at PhotoBench.Core.Reporting.ScenarioRunner.RunAsync(IEnumerable`1 selected, CancellationToken cancellationToken) in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Core\Reporting\ScenarioRunner.cs:line 107
-   at PhotoBench.Tests.ReviewRegressionTests.RefusalAfterCompletedScenarioPreservesItsSamplesAndTrace() in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\ReviewRegressionTests.cs:line 28
-   at PhotoBench.Tests.ReviewRegressionTests.RefusalAfterCompletedScenarioPreservesItsSamplesAndTrace() in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\ReviewRegressionTests.cs:line 31
+   at PhotoBench.Core.Reporting.ScenarioRunner.RunAsync(IEnumerable`1 selected, CancellationToken cancellationToken) in WORKSPACE\host\PhotoBench.Core\Reporting\ScenarioRunner.cs:line 107
+   at PhotoBench.Tests.ReviewRegressionTests.RefusalAfterCompletedScenarioPreservesItsSamplesAndTrace() in WORKSPACE\host\PhotoBench.Tests\ReviewRegressionTests.cs:line 28
+   at PhotoBench.Tests.ReviewRegressionTests.RefusalAfterCompletedScenarioPreservesItsSamplesAndTrace() in WORKSPACE\host\PhotoBench.Tests\ReviewRegressionTests.cs:line 31
 --- End of stack trace from previous location ---
 [xUnit.net 00:00:05.18]     PhotoBench.Tests.ReviewRegressionTests.CommunicationCancellationPreservesCompletedChecksAndInterruptedSession [FAIL]
   Failed PhotoBench.Tests.ReviewRegressionTests.CommunicationCancellationPreservesCompletedChecksAndInterruptedSession [283 ms]
@@ -50,8 +50,8 @@ A total of 1 test files matched the specified pattern.
 Expected: True
 Actual:   False
   Stack trace:
-     at PhotoBench.Tests.ReviewRegressionTests.CommunicationCancellationPreservesCompletedChecksAndInterruptedSession() in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\ReviewRegressionTests.cs:line 43
-   at PhotoBench.Tests.ReviewRegressionTests.CommunicationCancellationPreservesCompletedChecksAndInterruptedSession() in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\ReviewRegressionTests.cs:line 49
+     at PhotoBench.Tests.ReviewRegressionTests.CommunicationCancellationPreservesCompletedChecksAndInterruptedSession() in WORKSPACE\host\PhotoBench.Tests\ReviewRegressionTests.cs:line 43
+   at PhotoBench.Tests.ReviewRegressionTests.CommunicationCancellationPreservesCompletedChecksAndInterruptedSession() in WORKSPACE\host\PhotoBench.Tests\ReviewRegressionTests.cs:line 49
 --- End of stack trace from previous location ---
 
 Failed!  - Failed:     3,Passed:     0,Skipped:     0,Total:     3,Duration: 4 s - PhotoBench.Tests.dll (net10.0)

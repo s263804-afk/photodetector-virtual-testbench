@@ -1,15 +1,15 @@
-[01:00:53.2303] [INFO] Loaded monitor commands from: C:\Users\ROG\AppData\Local\PortfolioTools\renode-1.17.0\renode_1.17.0-portable\scripts/monitor.py
+[01:00:53.2303] [INFO] Loaded monitor commands from: USER_HOME\AppData\Local\PortfolioTools\renode-1.17.0\renode_1.17.0-portable\scripts/monitor.py
 Renode, version 1.17.0 (1.17.0+20260906gitf1dd1b4af)
 
 (monitor) include @scripts/single-node/stm32f4_discovery.resc
-[01:00:53.2535] [INFO] Including script(s): C:\Users\ROG\AppData\Local\PortfolioTools\renode-1.17.0\renode_1.17.0-portable\scripts\single-node\stm32f4_discovery.resc
+[01:00:53.2535] [INFO] Including script(s): USER_HOME\AppData\Local\PortfolioTools\renode-1.17.0\renode_1.17.0-portable\scripts\single-node\stm32f4_discovery.resc
 [01:00:53.2638] [INFO] System bus created.
 [01:00:53.8496] [INFO] SynopsysEthernetMAC: Bus width not specified, defaulting to Bits32
 [01:00:53.9196] [INFO] Downloading https://dl.antmicro.com/projects/renode/svd/STM32F40x.svd.gz.
 [01:00:54.1961] [INFO] Download done.
 [01:00:54.1976] [INFO] Decompressing file
 [01:00:54.2096] [INFO] Decompression done
-[01:00:54.4040] [INFO] sysbus: Loaded SVD: C:\Users\ROG\AppData\Local\Temp\renode-5168\72b7b1b1-72d2-434a-8597-4c73a89809f3.tmp. Name: STM32F40x. Description: STM32F40x.
+[01:00:54.4040] [INFO] sysbus: Loaded SVD: USER_HOME\AppData\Local\Temp\renode-5168\72b7b1b1-72d2-434a-8597-4c73a89809f3.tmp. Name: STM32F40x. Description: STM32F40x.
 [01:00:54.8605] [INFO] Downloading https://dl.antmicro.com/projects/renode/stm32f4discovery.elf-s_445441-827a0dedd3790f4559d7518320006613768b5e72.
 [01:00:55.0408] [INFO] Download done.
 [01:00:55.0906] [INFO] sysbus: Loading block of 78080 bytes length at 0x8000000.

@@ -1,17 +1,12 @@
-# Independent whole-branch review and fixes
+# Reliability fixes
 
-Review range51d2182..d9ca9c5; read-only fresh-context reviewer. No Critical findings.
-Two Important findings: connection refusal escaped the runner/CLI without preserving
-reports; communication interruption discarded accumulated checks/session IDs/trace.
-Three regression tests reproduced these failures before the changes and passed after.
-Final main/fresh suites49/49, portable C3/3 and actual six-group demo passed.
+Three regression tests reproduced two cases in which the runner lost evidence of an interrupted test. All three passed after the fixes.
 
-One deferred Minor: HELLO protocol/mode validation uses substring matches. Own
-firmware advertises exact expected fields; compatibility with other firmware is limited.
-The reviewer independently reran all555 C assertions and recomputed the noise reference.
+| Failure | Behaviour after the fix |
+| --- | --- |
+| The simulator refuses a connection | The CLI writes a [failure report](../reports/evidence/review-refused-report/report.html) with the run outcome. |
+| Communication stops during a test | The report retains completed checks, session IDs and the trace up to the interruption. |
 
-Evidence boundaries acknowledged: no physical ADC/analog/timing validation, no clean-OS
-installation, remote CI not yet observed at the time of review.
-Additional actual incident during verification: Renode's shared global history file
-contended between processes. A per-launch config/history fixed this; failure evidence
-is saved in review-history-race-red.log and review-history-race-renode.log.
+Concurrent simulator launches also competed for a shared Renode history file. Each launch now has a separate configuration and history file. See the [host log](../reports/evidence/review-history-race-red.log) and [Renode log](../reports/evidence/review-history-race-renode.log).
+
+The remaining compatibility limit concerns substring matching in the HELLO response. See [verification](../reports/verification.md) for affected inputs and test coverage.

@@ -166,16 +166,5 @@
       "publication": "Localized display text translated or excerpted; numeric results and outcomes unchanged"
     }
   ],
-  "renamed_documents": {
-    "docs/CV_ENTRY_EN_ZH.md": "docs/CV_ENTRY_EN.md",
-    "docs/DEMO_EN_ZH.md": "docs/DEMO_EN.md",
-    "docs/lessons/E1_EN_ZH.md": "docs/lessons/E1_EN.md",
-    "docs/lessons/E2_EN_ZH.md": "docs/lessons/E2_EN.md",
-    "docs/lessons/E3_EN_ZH.md": "docs/lessons/E3_EN.md",
-    "docs/lessons/E4_EN_ZH.md": "docs/lessons/E4_EN.md",
-    "docs/lessons/E5_EN_ZH.md": "docs/lessons/E5_EN.md",
-    "docs/lessons/E6_EN_ZH.md": "docs/lessons/E6_EN.md",
-    "docs/lessons/E7_EN_ZH.md": "docs/lessons/E7_EN.md",
-    "docs/lessons/E8_EN_ZH.md": "docs/lessons/E8_EN.md"
-  }
+  "path_note": "Published copies use WORKSPACE for the project directory and USER_HOME for local user paths. Measurements and test outcomes are unchanged."
 }

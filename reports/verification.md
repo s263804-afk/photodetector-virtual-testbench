@@ -1,40 +1,31 @@
-# Verified release checkpoint —14 November2026
+# Firmware and host verification
 
-- Host C: CTest3/3; filter245, protocol89 and device221 assertions (555 total).
-- NET10:49 passed,0 failed,0 skipped, including actual Renode ARM integration.
-- ARM: project firmware cross-compiled with GCC14.3.1, Cortex-M4/Thumb, warnings as errors.
-- Release NET build:0 warnings,0 errors.
-- CLI: all six groupsPASS;3968 actual UART sample tuples; JSON/CSV/HTML saved.
-- Host UBSan probe: compiled and ran the device executable,221 assertionsPASS.
-  This applies to host C under Zig/Clang, not the emulated ARM or all configurations.
-- Fresh reproduction: separate source copy, venv, C/ARM builds and NET artifacts,
-  full49 tests and CLI allPASS. Reused Windows OS, Python base, hash-verified tool
-  archives and user NuGet cache; this was not a fresh operating-system installation.
-- Remote CI is CONFIGURED_NOT_YET_OBSERVED; local evidence does not imply GitHub CI ran.
-- Independent whole-branch review: two Important findings fixed with three RED-to-GREEN regressions; full49/49 and fresh49/49 suites passed.
+The Windows verification run on 14 November 2026 exercised the C firmware, the .NET host and their interaction through Renode.
 
-Evidence: review-full-verification.log, e8-fresh.json, e8-fresh-verification.log,
-e8-setup.log, e8-ubsan.log and test-results/verification.trx under reports/evidence.
-Earlier RED/failure logs intentionally remain as diagnostic history.
+| Layer | Result |
+| --- | --- |
+| Host C tests | 3/3 executables passed. Filter 245, protocol 89 and device 221 assertions |
+| Host undefined-behaviour check | 221 device assertions passed under Zig/Clang UBSan on the host |
+| ARM build | Cortex-M4 Thumb with GCC 14.3.1 and warnings treated as errors |
+| .NET 10 | 49 passed, 0 failed, 0 skipped. The release build had no warnings or errors |
+| End-to-end run | 6 scenario groups passed, 3,968 sample tuples returned through emulated UART |
 
-The review fixes preserve results on connection refusal and retain accumulated checks,
-session IDs and traces on communication interruption. A later parallel run exposed
-Renode history-file sharing; each launch now uses a private config/history file.
+[Full run](evidence/review-full-verification.log) · [Test results](evidence/test-results/verification.trx) · [Repeat run](evidence/e8-fresh-verification.log) · [GitHub Actions run](https://github.com/s263804-afk/photodetector-virtual-testbench/actions/runs/52028319761)
 
-Deferred minor: HELLO compatibility uses substring matching, so a different device
-advertising protocol=10 or mode=VIRTUAL_FEED_OTHER could be accepted. The tested
-project firmware advertises the exact required values. Strict field parsing is deferred.
+A second run used a separate source copy, Python environment, C and ARM builds and .NET outputs. It reused the same Windows installation, base Python, verified tool archives and NuGet cache. All 49 tests and the CLI run passed again.
 
-The actual simulator reset-vector bug and fix are documented in docs/bug-report.md.
-Physical hardware, ADC/DMA and measured optical performance remain unverified.
-Renode vendor runtimeNET8.0.10 remains a disclosed dependency gap; C# hostNET10.0.15.
+## Regression coverage
 
-## English publication copy
+- The [reset case](../docs/bug-report.md) checks that the emulated device can respond over an existing TCP connection after a reset.
+- Three regression tests cover two reporting issues. The runner now preserves results on connection refusal and retains earlier checks, session IDs and traces when communication stops.
+- Concurrent launches use separate Renode configuration and history files after a shared history file caused a failure.
 
-Documentation is published in English. Localized diagnostic labels in selected
-archived transcripts/reports were translated or excerpted for publication; these
-files are labelled and are not presented as verbatim raw console output. Original
-transcripts are retained in a separate local backup.
-See english-publication.json for original hashes and the affected-file list.
-The original English GitHub execution log is evidence/github-ci-verified.log.
-Numeric measurements, test outcomes, algorithms and source-data captures are unchanged.
+## Limits
+
+The HELLO compatibility check uses substring matching. An external device advertising `protocol=10` or `mode=VIRTUAL_FEED_OTHER` could pass it. The project firmware sends the exact expected values. The host UBSan run covers the host device executable only. No physical ADC, DMA or optical measurements were made.
+
+## Evidence
+
+[Setup](evidence/e8-setup.log) · [UBSan](evidence/e8-ubsan.log) · [Repeat-run metadata](evidence/e8-fresh.json) · [Archived CI log](evidence/github-ci-verified.log)
+
+Failed runs are retained for diagnosis. Some archived logs contain translated labels or excerpts. Published copies use `WORKSPACE` and `USER_HOME` in place of local paths. Measurements and verdicts are unchanged. The [evidence index](english-publication.json) lists original hashes for translated files.

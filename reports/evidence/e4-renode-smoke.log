@@ -1,10 +1,10 @@
-[01:21:01.8369] [INFO] Loaded monitor commands from: C:\Users\ROG\AppData\Local\PortfolioTools\renode-1.17.0\renode_1.17.0-portable\scripts/monitor.py
+[01:21:01.8369] [INFO] Loaded monitor commands from: USER_HOME\AppData\Local\PortfolioTools\renode-1.17.0\renode_1.17.0-portable\scripts/monitor.py
 Renode, version 1.17.0 (1.17.0+20260906gitf1dd1b4af)
 
 (monitor) i $CWD/simulation/platform.resc
-[01:21:01.9161] [INFO] Including script(s): C:\Users\ROG\AppData\Local\PortfolioTools\photobench-runs\e4-smoke\simulation\platform.resc
+[01:21:01.9161] [INFO] Including script(s): USER_HOME\AppData\Local\PortfolioTools\photobench-runs\e4-smoke\simulation\platform.resc
 [01:21:02.7465] [INFO] System bus created.
-[01:21:03.3062] [INFO] Old file C:\Users\ROG\AppData\Local\PortfolioTools\photobench-runs\e4-smoke\.local\uart-production.log moved to C:\Users\ROG\AppData\Local\PortfolioTools\photobench-runs\e4-smoke\.local\uart-production.log.1
+[01:21:03.3062] [INFO] Old file USER_HOME\AppData\Local\PortfolioTools\photobench-runs\e4-smoke\.local\uart-production.log moved to USER_HOME\AppData\Local\PortfolioTools\photobench-runs\e4-smoke\.local\uart-production.log.1
 [01:21:03.4299] [INFO] sysbus: Loading block of 3448 bytes length at 0x8000000.
 [01:21:03.4366] [INFO] sysbus: Loading block of 1636 bytes length at 0x8000D78.
 Starting emulation...

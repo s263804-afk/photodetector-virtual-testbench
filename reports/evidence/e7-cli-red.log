@@ -2,12 +2,12 @@
 # Localized labels were translated and untranslated lines omitted.
 # Original transcript SHA256: 16e71d30862dd8b0bbc2e2ef7716857a2642dbc6ea1fe82cd8e76a65e2eab00a
   Determining projects to restore...
-  Restored C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\PhotoBench.Tests.csproj (elapsed 359 ms).
+  Restored WORKSPACE\host\PhotoBench.Tests\PhotoBench.Tests.csproj (elapsed 359 ms).
 # Localized diagnostic line omitted (original line 3).
-  PhotoBench.Core -> C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Core\bin\Debug\net10.0\PhotoBench.Core.dll
-  PhotoBench.Cli -> C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Cli\bin\Debug\net10.0\PhotoBench.Cli.dll
-  PhotoBench.Tests -> C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\bin\Debug\net10.0\PhotoBench.Tests.dll
-C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\bin\Debug\net10.0\PhotoBench.Tests.dll (.NETCoreApp,Version=v10.0) test run
+  PhotoBench.Core -> WORKSPACE\host\PhotoBench.Core\bin\Debug\net10.0\PhotoBench.Core.dll
+  PhotoBench.Cli -> WORKSPACE\host\PhotoBench.Cli\bin\Debug\net10.0\PhotoBench.Cli.dll
+  PhotoBench.Tests -> WORKSPACE\host\PhotoBench.Tests\bin\Debug\net10.0\PhotoBench.Tests.dll
+WORKSPACE\host\PhotoBench.Tests\bin\Debug\net10.0\PhotoBench.Tests.dll (.NETCoreApp,Version=v10.0) test run
 A total of 1 test files matched the specified pattern.
 [xUnit.net 00:00:00.30]     PhotoBench.Tests.CliTests.InvalidCommandIsRejectedBeforeConnecting(flag: "--scenario", value: "made_up") [FAIL]
 [xUnit.net 00:00:00.31]     PhotoBench.Tests.CliTests.InvalidCommandIsRejectedBeforeConnecting(flag: "--port", value: "0") [FAIL]
@@ -22,12 +22,12 @@ Expected: typeof(System.ArgumentException)
 Actual:   typeof(System.NotImplementedException)
 ---- System.NotImplementedException : The method or operation is not implemented.
   Stack trace:
-     at PhotoBench.Tests.CliTests.InvalidCommandIsRejectedBeforeConnecting(String flag, String value) in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\CliTests.cs:line 21
+     at PhotoBench.Tests.CliTests.InvalidCommandIsRejectedBeforeConnecting(String flag, String value) in WORKSPACE\host\PhotoBench.Tests\CliTests.cs:line 21
    at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
    at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
 ----- Inner Stack Trace -----
-   at PhotoBench.Cli.CliOptions.Parse(String[] args) in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Cli\CliOptions.cs:line 6
-   at PhotoBench.Tests.CliTests.<>c__DisplayClass1_0.<InvalidCommandIsRejectedBeforeConnecting>b__0() in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\CliTests.cs:line 21
+   at PhotoBench.Cli.CliOptions.Parse(String[] args) in WORKSPACE\host\PhotoBench.Cli\CliOptions.cs:line 6
+   at PhotoBench.Tests.CliTests.<>c__DisplayClass1_0.<InvalidCommandIsRejectedBeforeConnecting>b__0() in WORKSPACE\host\PhotoBench.Tests\CliTests.cs:line 21
   Failed PhotoBench.Tests.CliTests.InvalidCommandIsRejectedBeforeConnecting(flag: "--port", value: "0") [< 1 ms]
   Error message:
    Assert.Throws() Failure: Exception type was not an exact match
@@ -35,12 +35,12 @@ Expected: typeof(System.ArgumentException)
 Actual:   typeof(System.NotImplementedException)
 ---- System.NotImplementedException : The method or operation is not implemented.
   Stack trace:
-     at PhotoBench.Tests.CliTests.InvalidCommandIsRejectedBeforeConnecting(String flag, String value) in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\CliTests.cs:line 21
+     at PhotoBench.Tests.CliTests.InvalidCommandIsRejectedBeforeConnecting(String flag, String value) in WORKSPACE\host\PhotoBench.Tests\CliTests.cs:line 21
    at InvokeStub_CliTests.InvalidCommandIsRejectedBeforeConnecting(Object, Span`1)
    at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
 ----- Inner Stack Trace -----
-   at PhotoBench.Cli.CliOptions.Parse(String[] args) in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Cli\CliOptions.cs:line 6
-   at PhotoBench.Tests.CliTests.<>c__DisplayClass1_0.<InvalidCommandIsRejectedBeforeConnecting>b__0() in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\CliTests.cs:line 21
+   at PhotoBench.Cli.CliOptions.Parse(String[] args) in WORKSPACE\host\PhotoBench.Cli\CliOptions.cs:line 6
+   at PhotoBench.Tests.CliTests.<>c__DisplayClass1_0.<InvalidCommandIsRejectedBeforeConnecting>b__0() in WORKSPACE\host\PhotoBench.Tests\CliTests.cs:line 21
   Failed PhotoBench.Tests.CliTests.InvalidCommandIsRejectedBeforeConnecting(flag: "--unknown", value: "x") [< 1 ms]
   Error message:
    Assert.Throws() Failure: Exception type was not an exact match
@@ -48,12 +48,12 @@ Expected: typeof(System.ArgumentException)
 Actual:   typeof(System.NotImplementedException)
 ---- System.NotImplementedException : The method or operation is not implemented.
   Stack trace:
-     at PhotoBench.Tests.CliTests.InvalidCommandIsRejectedBeforeConnecting(String flag, String value) in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\CliTests.cs:line 21
+     at PhotoBench.Tests.CliTests.InvalidCommandIsRejectedBeforeConnecting(String flag, String value) in WORKSPACE\host\PhotoBench.Tests\CliTests.cs:line 21
    at InvokeStub_CliTests.InvalidCommandIsRejectedBeforeConnecting(Object, Span`1)
    at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
 ----- Inner Stack Trace -----
-   at PhotoBench.Cli.CliOptions.Parse(String[] args) in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Cli\CliOptions.cs:line 6
-   at PhotoBench.Tests.CliTests.<>c__DisplayClass1_0.<InvalidCommandIsRejectedBeforeConnecting>b__0() in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\CliTests.cs:line 21
+   at PhotoBench.Cli.CliOptions.Parse(String[] args) in WORKSPACE\host\PhotoBench.Cli\CliOptions.cs:line 6
+   at PhotoBench.Tests.CliTests.<>c__DisplayClass1_0.<InvalidCommandIsRejectedBeforeConnecting>b__0() in WORKSPACE\host\PhotoBench.Tests\CliTests.cs:line 21
   Failed PhotoBench.Tests.CliTests.InvalidCommandIsRejectedBeforeConnecting(flag: "--low-limit", value: "4095") [< 1 ms]
   Error message:
    Assert.Throws() Failure: Exception type was not an exact match
@@ -61,12 +61,12 @@ Expected: typeof(System.ArgumentException)
 Actual:   typeof(System.NotImplementedException)
 ---- System.NotImplementedException : The method or operation is not implemented.
   Stack trace:
-     at PhotoBench.Tests.CliTests.InvalidCommandIsRejectedBeforeConnecting(String flag, String value) in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\CliTests.cs:line 21
+     at PhotoBench.Tests.CliTests.InvalidCommandIsRejectedBeforeConnecting(String flag, String value) in WORKSPACE\host\PhotoBench.Tests\CliTests.cs:line 21
    at InvokeStub_CliTests.InvalidCommandIsRejectedBeforeConnecting(Object, Span`1)
    at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
 ----- Inner Stack Trace -----
-   at PhotoBench.Cli.CliOptions.Parse(String[] args) in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Cli\CliOptions.cs:line 6
-   at PhotoBench.Tests.CliTests.<>c__DisplayClass1_0.<InvalidCommandIsRejectedBeforeConnecting>b__0() in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\CliTests.cs:line 21
+   at PhotoBench.Cli.CliOptions.Parse(String[] args) in WORKSPACE\host\PhotoBench.Cli\CliOptions.cs:line 6
+   at PhotoBench.Tests.CliTests.<>c__DisplayClass1_0.<InvalidCommandIsRejectedBeforeConnecting>b__0() in WORKSPACE\host\PhotoBench.Tests\CliTests.cs:line 21
   Failed PhotoBench.Tests.CliTests.InvalidCommandIsRejectedBeforeConnecting(flag: "--transport", value: "serial") [< 1 ms]
   Error message:
    Assert.Throws() Failure: Exception type was not an exact match
@@ -74,18 +74,18 @@ Expected: typeof(System.ArgumentException)
 Actual:   typeof(System.NotImplementedException)
 ---- System.NotImplementedException : The method or operation is not implemented.
   Stack trace:
-     at PhotoBench.Tests.CliTests.InvalidCommandIsRejectedBeforeConnecting(String flag, String value) in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\CliTests.cs:line 21
+     at PhotoBench.Tests.CliTests.InvalidCommandIsRejectedBeforeConnecting(String flag, String value) in WORKSPACE\host\PhotoBench.Tests\CliTests.cs:line 21
    at InvokeStub_CliTests.InvalidCommandIsRejectedBeforeConnecting(Object, Span`1)
    at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
 ----- Inner Stack Trace -----
-   at PhotoBench.Cli.CliOptions.Parse(String[] args) in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Cli\CliOptions.cs:line 6
-   at PhotoBench.Tests.CliTests.<>c__DisplayClass1_0.<InvalidCommandIsRejectedBeforeConnecting>b__0() in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\CliTests.cs:line 21
+   at PhotoBench.Cli.CliOptions.Parse(String[] args) in WORKSPACE\host\PhotoBench.Cli\CliOptions.cs:line 6
+   at PhotoBench.Tests.CliTests.<>c__DisplayClass1_0.<InvalidCommandIsRejectedBeforeConnecting>b__0() in WORKSPACE\host\PhotoBench.Tests\CliTests.cs:line 21
   Failed PhotoBench.Tests.CliTests.DocumentedCommandSelectsAllSixGroupsAndExplicitEndpoint [< 1 ms]
   Error message:
    System.NotImplementedException : The method or operation is not implemented.
   Stack trace:
-     at PhotoBench.Cli.CliOptions.Parse(String[] args) in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Cli\CliOptions.cs:line 6
-   at PhotoBench.Tests.CliTests.DocumentedCommandSelectsAllSixGroupsAndExplicitEndpoint() in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\CliTests.cs:line 11
+     at PhotoBench.Cli.CliOptions.Parse(String[] args) in WORKSPACE\host\PhotoBench.Cli\CliOptions.cs:line 6
+   at PhotoBench.Tests.CliTests.DocumentedCommandSelectsAllSixGroupsAndExplicitEndpoint() in WORKSPACE\host\PhotoBench.Tests\CliTests.cs:line 11
    at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
    at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
 [xUnit.net 00:00:03.83]     PhotoBench.Tests.ReportTests.AllScenariosRunAgainstActualArmAndPassIndependentLimits [FAIL]
@@ -93,9 +93,9 @@ Actual:   typeof(System.NotImplementedException)
   Error message:
    System.NotImplementedException : The method or operation is not implemented.
   Stack trace:
-     at PhotoBench.Core.Reporting.ReleaseMetadata.Create(String root, String elfSha256, UInt16 low, UInt16 high) in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Core\Reporting\ReleaseMetadata.cs:line 6
-   at PhotoBench.Tests.ReportTests.AllScenariosRunAgainstActualArmAndPassIndependentLimits() in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\ReportTests.cs:line 54
-   at PhotoBench.Tests.ReportTests.AllScenariosRunAgainstActualArmAndPassIndependentLimits() in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\ReportTests.cs:line 63
+     at PhotoBench.Core.Reporting.ReleaseMetadata.Create(String root, String elfSha256, UInt16 low, UInt16 high) in WORKSPACE\host\PhotoBench.Core\Reporting\ReleaseMetadata.cs:line 6
+   at PhotoBench.Tests.ReportTests.AllScenariosRunAgainstActualArmAndPassIndependentLimits() in WORKSPACE\host\PhotoBench.Tests\ReportTests.cs:line 54
+   at PhotoBench.Tests.ReportTests.AllScenariosRunAgainstActualArmAndPassIndependentLimits() in WORKSPACE\host\PhotoBench.Tests\ReportTests.cs:line 63
 --- End of stack trace from previous location ---
 
 Failed!  - Failed:     7,Passed:     0,Skipped:     0,Total:     7,Duration: 3 s - PhotoBench.Tests.dll (net10.0)

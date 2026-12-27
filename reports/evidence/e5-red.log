@@ -1,9 +1,9 @@
 # English publication excerpt; not a verbatim local transcript.
 # Localized labels were translated and untranslated lines omitted.
 # Original transcript SHA256: 861e54f63b9bff561fbced98867b7c6f4f6fdcda94476bcfc82e45855c65a8a1
-  PhotoBench.Core -> C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Core\bin\Debug\net10.0\PhotoBench.Core.dll
-  PhotoBench.Tests -> C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\bin\Debug\net10.0\PhotoBench.Tests.dll
-C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\bin\Debug\net10.0\PhotoBench.Tests.dll (.NETCoreApp,Version=v10.0) test run
+  PhotoBench.Core -> WORKSPACE\host\PhotoBench.Core\bin\Debug\net10.0\PhotoBench.Core.dll
+  PhotoBench.Tests -> WORKSPACE\host\PhotoBench.Tests\bin\Debug\net10.0\PhotoBench.Tests.dll
+WORKSPACE\host\PhotoBench.Tests\bin\Debug\net10.0\PhotoBench.Tests.dll (.NETCoreApp,Version=v10.0) test run
 A total of 1 test files matched the specified pattern.
 [xUnit.net 00:00:00.23]     PhotoBench.Tests.OpticsTests.FitExcludesRailsAndNeedsThreeDistinctUnclippedLevels [FAIL]
 [xUnit.net 00:00:00.25]     PhotoBench.Tests.OpticsTests.SavedNoiseMatchesIndependentPythonReference [FAIL]
@@ -18,16 +18,16 @@ A total of 1 test files matched the specified pattern.
   Error message:
    System.NotImplementedException : The method or operation is not implemented.
   Stack trace:
-     at PhotoBench.Core.Analysis.MeasurementAnalysis.FitLine(IEnumerable`1 points) in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Core\Analysis\MeasurementAnalysis.cs:line 14
-   at PhotoBench.Tests.OpticsTests.FitExcludesRailsAndNeedsThreeDistinctUnclippedLevels() in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\OpticsTests.cs:line 65
+     at PhotoBench.Core.Analysis.MeasurementAnalysis.FitLine(IEnumerable`1 points) in WORKSPACE\host\PhotoBench.Core\Analysis\MeasurementAnalysis.cs:line 14
+   at PhotoBench.Tests.OpticsTests.FitExcludesRailsAndNeedsThreeDistinctUnclippedLevels() in WORKSPACE\host\PhotoBench.Tests\OpticsTests.cs:line 65
    at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
    at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
   Failed PhotoBench.Tests.OpticsTests.SavedNoiseMatchesIndependentPythonReference [16 ms]
   Error message:
    System.NotImplementedException : The method or operation is not implemented.
   Stack trace:
-     at PhotoBench.Core.Optics.ReferenceFilter.Process(IReadOnlyList`1 samples) in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Core\Optics\OpticalModel.cs:line 17
-   at PhotoBench.Tests.OpticsTests.SavedNoiseMatchesIndependentPythonReference() in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\OpticsTests.cs:line 83
+     at PhotoBench.Core.Optics.ReferenceFilter.Process(IReadOnlyList`1 samples) in WORKSPACE\host\PhotoBench.Core\Optics\OpticalModel.cs:line 17
+   at PhotoBench.Tests.OpticsTests.SavedNoiseMatchesIndependentPythonReference() in WORKSPACE\host\PhotoBench.Tests\OpticsTests.cs:line 83
    at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
    at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
   Failed PhotoBench.Tests.OpticsTests.InvalidModelConfigurationCannotProduceSamples [1 ms]
@@ -37,58 +37,58 @@ Expected: typeof(System.ArgumentException)
 Actual:   typeof(System.NotImplementedException)
 ---- System.NotImplementedException : The method or operation is not implemented.
   Stack trace:
-     at PhotoBench.Tests.OpticsTests.InvalidModelConfigurationCannotProduceSamples() in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\OpticsTests.cs:line 22
+     at PhotoBench.Tests.OpticsTests.InvalidModelConfigurationCannotProduceSamples() in WORKSPACE\host\PhotoBench.Tests\OpticsTests.cs:line 22
    at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
    at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
 ----- Inner Stack Trace -----
-   at PhotoBench.Core.Optics.OpticalModel.Generate(ScenarioConfig config) in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Core\Optics\OpticalModel.cs:line 12
-   at PhotoBench.Tests.OpticsTests.<>c__DisplayClass1_0.<InvalidModelConfigurationCannotProduceSamples>b__2() in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\OpticsTests.cs:line 22
+   at PhotoBench.Core.Optics.OpticalModel.Generate(ScenarioConfig config) in WORKSPACE\host\PhotoBench.Core\Optics\OpticalModel.cs:line 12
+   at PhotoBench.Tests.OpticsTests.<>c__DisplayClass1_0.<InvalidModelConfigurationCannotProduceSamples>b__2() in WORKSPACE\host\PhotoBench.Tests\OpticsTests.cs:line 22
   Failed PhotoBench.Tests.OpticsTests.DirectWindowReferenceHasKnownStartupAndStepResults [< 1 ms]
   Error message:
    System.NotImplementedException : The method or operation is not implemented.
   Stack trace:
-     at PhotoBench.Core.Optics.ReferenceFilter.Process(IReadOnlyList`1 samples) in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Core\Optics\OpticalModel.cs:line 17
-   at PhotoBench.Tests.OpticsTests.DirectWindowReferenceHasKnownStartupAndStepResults() in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\OpticsTests.cs:line 30
+     at PhotoBench.Core.Optics.ReferenceFilter.Process(IReadOnlyList`1 samples) in WORKSPACE\host\PhotoBench.Core\Optics\OpticalModel.cs:line 17
+   at PhotoBench.Tests.OpticsTests.DirectWindowReferenceHasKnownStartupAndStepResults() in WORKSPACE\host\PhotoBench.Tests\OpticsTests.cs:line 30
    at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
    at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
   Failed PhotoBench.Tests.OpticsTests.StatisticsUsesSampleDeviationAndExplicitInsufficientData [< 1 ms]
   Error message:
    System.NotImplementedException : The method or operation is not implemented.
   Stack trace:
-     at PhotoBench.Core.Analysis.MeasurementAnalysis.Stats(IEnumerable`1 values) in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Core\Analysis\MeasurementAnalysis.cs:line 11
-   at PhotoBench.Tests.OpticsTests.StatisticsUsesSampleDeviationAndExplicitInsufficientData() in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\OpticsTests.cs:line 40
+     at PhotoBench.Core.Analysis.MeasurementAnalysis.Stats(IEnumerable`1 values) in WORKSPACE\host\PhotoBench.Core\Analysis\MeasurementAnalysis.cs:line 11
+   at PhotoBench.Tests.OpticsTests.StatisticsUsesSampleDeviationAndExplicitInsufficientData() in WORKSPACE\host\PhotoBench.Tests\OpticsTests.cs:line 40
    at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
    at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
   Failed PhotoBench.Tests.OpticsTests.SummarySeparatesSettledWindowClippingAndBaseline [1 ms]
   Error message:
    System.NotImplementedException : The method or operation is not implemented.
   Stack trace:
-     at PhotoBench.Core.Optics.ReferenceFilter.Process(IReadOnlyList`1 samples) in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Core\Optics\OpticalModel.cs:line 17
-   at PhotoBench.Tests.OpticsTests.SummarySeparatesSettledWindowClippingAndBaseline() in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\OpticsTests.cs:line 55
+     at PhotoBench.Core.Optics.ReferenceFilter.Process(IReadOnlyList`1 samples) in WORKSPACE\host\PhotoBench.Core\Optics\OpticalModel.cs:line 17
+   at PhotoBench.Tests.OpticsTests.SummarySeparatesSettledWindowClippingAndBaseline() in WORKSPACE\host\PhotoBench.Tests\OpticsTests.cs:line 55
    at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
    at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
   Failed PhotoBench.Tests.OpticsTests.ModelUsesWattsAndRoundsClippedVoltage(power: 10, expected: 869) [< 1 ms]
   Error message:
    System.NotImplementedException : The method or operation is not implemented.
   Stack trace:
-     at PhotoBench.Core.Optics.OpticalModel.Generate(ScenarioConfig config) in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Core\Optics\OpticalModel.cs:line 12
-   at PhotoBench.Tests.OpticsTests.ModelUsesWattsAndRoundsClippedVoltage(Double power, Int32 expected) in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\OpticsTests.cs:line 13
+     at PhotoBench.Core.Optics.OpticalModel.Generate(ScenarioConfig config) in WORKSPACE\host\PhotoBench.Core\Optics\OpticalModel.cs:line 12
+   at PhotoBench.Tests.OpticsTests.ModelUsesWattsAndRoundsClippedVoltage(Double power, Int32 expected) in WORKSPACE\host\PhotoBench.Tests\OpticsTests.cs:line 13
    at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)
    at System.Reflection.MethodBaseInvoker.InvokeDirectByRefWithFewArgs(Object obj, Span`1 copyOfArgs, BindingFlags invokeAttr)
   Failed PhotoBench.Tests.OpticsTests.ModelUsesWattsAndRoundsClippedVoltage(power: 60, expected: 4095) [< 1 ms]
   Error message:
    System.NotImplementedException : The method or operation is not implemented.
   Stack trace:
-     at PhotoBench.Core.Optics.OpticalModel.Generate(ScenarioConfig config) in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Core\Optics\OpticalModel.cs:line 12
-   at PhotoBench.Tests.OpticsTests.ModelUsesWattsAndRoundsClippedVoltage(Double power, Int32 expected) in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\OpticsTests.cs:line 13
+     at PhotoBench.Core.Optics.OpticalModel.Generate(ScenarioConfig config) in WORKSPACE\host\PhotoBench.Core\Optics\OpticalModel.cs:line 12
+   at PhotoBench.Tests.OpticsTests.ModelUsesWattsAndRoundsClippedVoltage(Double power, Int32 expected) in WORKSPACE\host\PhotoBench.Tests\OpticsTests.cs:line 13
    at InvokeStub_OpticsTests.ModelUsesWattsAndRoundsClippedVoltage(Object, Span`1)
    at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
   Failed PhotoBench.Tests.OpticsTests.ModelUsesWattsAndRoundsClippedVoltage(power: 0, expected: 124) [< 1 ms]
   Error message:
    System.NotImplementedException : The method or operation is not implemented.
   Stack trace:
-     at PhotoBench.Core.Optics.OpticalModel.Generate(ScenarioConfig config) in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Core\Optics\OpticalModel.cs:line 12
-   at PhotoBench.Tests.OpticsTests.ModelUsesWattsAndRoundsClippedVoltage(Double power, Int32 expected) in C:\Users\ROG\Documents\ChatGPT\SQL, STM32\projects\photodetector-virtual-testbench\host\PhotoBench.Tests\OpticsTests.cs:line 13
+     at PhotoBench.Core.Optics.OpticalModel.Generate(ScenarioConfig config) in WORKSPACE\host\PhotoBench.Core\Optics\OpticalModel.cs:line 12
+   at PhotoBench.Tests.OpticsTests.ModelUsesWattsAndRoundsClippedVoltage(Double power, Int32 expected) in WORKSPACE\host\PhotoBench.Tests\OpticsTests.cs:line 13
    at InvokeStub_OpticsTests.ModelUsesWattsAndRoundsClippedVoltage(Object, Span`1)
    at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
 

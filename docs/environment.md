@@ -15,17 +15,17 @@ The Arm/Renode hashes record the exact downloads; no publisher checksum comparis
 
 Important simulator dependency boundary: Renode's vendor portable bundle runs on its
 bundled .NET 8.0.10. This is separate from our C# application, which runs on supported
-.NET 10.0.15. A direct NET10 launcher attempt failed due mixed-framework dependencies;
+.NET 10.0.15. A direct NET 10 launcher attempt failed due mixed-framework dependencies;
 no unverified runtime substitution is used. The older vendor-bundled simulator runtime
 is a known tool dependency limitation pending an upstream update. The simulator is used
 only locally, with a loopback UART and stdin control (no network monitor exposed).
 
-The workspace path contains spaces and a comma. GCC linker-map arguments use -Xlinker
+Build paths can contain spaces and commas. GCC linker-map arguments use -Xlinker
 to preserve the comma. Renode execution artifacts are copied byte-for-byte into a
 project-owned no-space staging directory under LOCALAPPDATA/PortfolioTools/photobench-runs.
 The launcher records the loaded ELF hash. Source files remain in the user's workspace.
 
-Setup: scripts/setup.ps1 -Python <Python3.12.7 executable>; scripts/verify.ps1. Individual commands:
+Setup: scripts/setup.ps1 -Python <Python 3.12.7 executable>; scripts/verify.ps1. Individual commands:
 scripts/build-firmware.ps1; scripts/build-host-c.ps1; Python scripts/e1-smoke.py.
 
 Each C#/Python launcher now supplies --config pointing to a per-launch private config
